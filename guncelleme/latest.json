@@ -1,15 +1,15 @@
 {
-  "version": "0.1.21",
-  "notes": "Önemli düzeltme: listede görünmeyen eski bir maç yüzünden \"önce soruları bitirin\" uyarısında kilitlenme giderildi. Sorularda \"Geç\" düğmesi: emin olmadığınız birkaç soruyu atlayabilirsiniz. Ayarlar’da \"Güncellemeleri denetle\" düğmesi; \"Daha sonra\" dediğiniz güncelleme uygulamayı yeniden açınca tekrar sorulur. Oyuncu takibi çalışmıyorsa nedeni ekranda yazar.",
-  "pub_date": "2026-11-26T15:29:55Z",
+  "version": "0.1.22",
+  "notes": "Videoların oynarken sık sık durması giderildi (özellikle Evet/Hayır sorularında klipten klibe geçerken). Google ile bağlanırken Google uyarı gösterirse nasıl devam edileceği pencerede yazıyor.",
+  "pub_date": "2026-11-29T10:34:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTXpjVWNBZ1BwOG1FeHZRTU14MEw2a3g0dnRXaU1PcmFKUzFheTNRTkY5dVRtUnlKb2ZhcjkvUEhsbTdVbzhsbkZjZldVN080ak9uSjc0Y2dBY2hWM0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA1MDEwCWZpbGU6SG9ja2V5Q3V0LTAuMS4yMS1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yMQpOenQ1cmdpbU92SVNZT3Z5OTVqbTg1Lzh1aWEvSklkNlNPME1HaS9uYWZOMUpuNmpjNTU1Z3d3UXBBU1NZK0w0U3hwcVRQK3BRVFpxMHloMi9ubEVDZz09Cg==",
-      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.21-mac-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTXpPbHdVWnhpMkt4RTlkc0tRVnh2OW5FRFJQQjgwa280NVA4SmVDVDdicG9jSjh5TFV1WXFLc0hPVlRLNTJPSnBRRFBsUm9Qdy95Ym53VkJnODNMT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3MTA5CWZpbGU6SG9ja2V5Q3V0LTAuMS4yMi1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yMgpDMFV3eEY2V0JGZ01KTFhubVJjNnpqRU5lTlQ4V3pjNEhhakltS0kyWkJQZ25VeUVtYVIzT2FkK1ZySUtLUEdVa25YbDYra0RPQ2NoVW5wWnFLK2dBQT09Cg==",
+      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.22-mac-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTTNkSDNIU0tLL09TNVh6cmdtNmpQVW9pVXlJUjdqQUkzcHd1TGl6RjcwaVE3T25zTWF3TUZQbDl6WVY5K3NIaDV6V2kzaE5Hc0ZpeWNzMkFRWS9FNVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzAyODY5CWZpbGU6SG9ja2V5Q3V0LTAuMS4yMS1tYWMteDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjEKck44ZndQZTQyalJoR3VSdURhTVZVaEY1cHpQcEJabVV2UWhVbHBMYVc1d3NEUDBaTFBQUWN1RFNwdEFqbDlKMjNFeTh0cVhxajcvZWRDWmJxOXh3QlE9PQo=",
-      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.21-mac-x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTXlvc21qRUo1U21VYmhPOXIwWnJUaTBTdjNadUNnNkIwdXJKUEp6SXQvMStUcUovZVEzK3NrOFZrZjhMQzI3ZEJVT2FWRjNhVlhYY1dWL3FtUENCeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3MzA5CWZpbGU6SG9ja2V5Q3V0LTAuMS4yMi1tYWMteDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjIKN0hkZ1FvaUxYaU5ZRlppaU44am5vYlllT3Jrdy9xRi94K20vLzdDN2hoREV3b0ExaTlHMDdFNHJRTzlWWmFhWkdXS2VzSmtEdGhJaXlZWWFGbGljREE9PQo=",
+      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.22-mac-x64.app.tar.gz"
     }
   }
 }
