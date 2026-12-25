@@ -680,6 +680,10 @@ html.js .hero .hero-visual.rv.in{transform:none}
 .lg-ulke{margin:0;padding-top:7px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--tx-2)}
 .lg-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .lg-chip{display:inline-flex;align-items:center;min-height:34px;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--tx);font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+.lg-liste{min-width:0}
+.lg-soon-t{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--tx-3)}
+.lg-chips + .lg-soon-t{margin-top:12px}
+.lg-chip-soon{color:var(--tx-3);border-style:dashed;background:transparent;font-size:14px}
 @media (max-width:640px){.lg-row{grid-template-columns:minmax(0,1fr)}.lg-ulke{padding-top:0}}
 .lg-aff{margin:10px auto 0;max-width:62ch;text-align:center;color:var(--tx-3);font-size:13px;line-height:1.5}
 .lg-note{margin:22px auto 0;max-width:62ch;text-align:center;color:var(--tx-3);font-size:14px;line-height:1.55}

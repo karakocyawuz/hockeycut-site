@@ -156,8 +156,8 @@
      Biçim: "Ülke: Lig, Lig; Ülke: Lig…". Dil değişince (i18n:ready) ülke adı / genel ifadelerin çevrilmiş metniyle yeniden yazılır. */
   function ligListesi() {
     var hedef = $('[data-lig-liste]'); if (!hedef) return;
-    hedef.textContent = $$('#lgRows .lg-row').map(function (r) {
-      return r.querySelector('.lg-ulke').textContent.trim() + ': ' + $$('.lg-chip', r).map(function (c) { return c.textContent.trim(); }).join(', ');
+    hedef.textContent = $$('#lgRows .lg-row').filter(function (r) { return $$('.lg-chips:not(.lg-soon) .lg-chip', r).length; }).map(function (r) {   // KT-581: yalnız çalışan ligler
+      return r.querySelector('.lg-ulke').textContent.trim() + ': ' + $$('.lg-chips:not(.lg-soon) .lg-chip', r).map(function (c) { return c.textContent.trim(); }).join(', ');
     }).join('; ');
   }
   ligListesi();

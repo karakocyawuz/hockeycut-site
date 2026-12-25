@@ -18,8 +18,10 @@
     sel.innerHTML = '';
     var ph = d.createElement('option'); ph.value = ''; ph.textContent = T('dl.lig.ph'); sel.appendChild(ph);
     Array.prototype.forEach.call(satirlar.querySelectorAll('.lg-row'), function (satir) {
+      var cipler = satir.querySelectorAll('.lg-chips:not(.lg-soon) .lg-chip');   // KT-581: "yakında" çipleri seçilemez (maç kâğıdını otomatik bulamayan lig)
+      if (!cipler.length) return;                                                // yalnız yakında olan ülkenin grubu açılmaz
       var g = d.createElement('optgroup'); g.label = satir.querySelector('.lg-ulke').textContent.trim();
-      Array.prototype.forEach.call(satir.querySelectorAll('.lg-chip'), function (c) {
+      Array.prototype.forEach.call(cipler, function (c) {
         var o = d.createElement('option'); o.value = satir.getAttribute('data-lg'); o.textContent = c.textContent.trim().replace(/^\+\s*/, '');
         o.setAttribute('data-anahtar', satir.getAttribute('data-lg') + '|' + (c.getAttribute('data-i18n') || c.textContent.trim()));   // KT-546: takım listesi anahtarı (tools/kt546/takim-listesi.mjs ile aynı)
         g.appendChild(o);
