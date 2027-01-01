@@ -1,15 +1,15 @@
 {
-  "version": "0.1.38",
-  "notes": "Hazır maç analizi bilgisayarınıza artık şifreli geliyor; şifresini yalnız sizin uygulamanız açabiliyor. Kullanımda değişen bir şey yok.",
-  "pub_date": "2027-01-01T07:55:14Z",
+  "version": "0.1.39",
+  "notes": "Aynı e-postayla açtığınız iki cihaz artık eşitleniyor: etiketleriniz, çizimleriniz ve Evet/Hayır cevaplarınız öteki cihazda da görünür. Videonuz eşitlenmez. Taktik tahtasına renkli 2D ve 3D oyuncular eklendi.",
+  "pub_date": "2027-01-01T12:29:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTXlEQlVrWjYxOTlvRlVRRlZTNENjSVgyMDZiWTFuWGNoeTFBYld4eHRzelBkeEUvdnltb1FSUS9BTm9FRUZtSkVJT3ovODZIaEE1TTVTdUdDUTVhd0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5NjQzCWZpbGU6SG9ja2V5Q3V0LTAuMS4zOC1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zOApJT0RtSGVXOTlUQ05iQjFZaVkvS3hlNEE2WDM5cXY0T1JVQzlIYTNOOFJrMDkwbU1DRHlEN2JBam9USDlBL1JpNUNGMktPQVpOOTJvbHZwSWNXa3VBQT09Cg==",
-      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.38-mac-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTThhY21Lc0p5eVhMc0NBaGswV29oR0hsT0taNGMvSXFnM0IyYmpjVkFhNzFoNGxtR0tWQ3hkckhEd3JoU2h1Q2prZ1A5Y3RTY3k4TTNRcDhWTkdnMnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1OTE5CWZpbGU6SG9ja2V5Q3V0LTAuMS4zOS1tYWMtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zOQpoN2toT2Mwc0Q4ZlI2Z0l0ekkrOWVCQXdZZW1pZS9NcStiRDYwT25uTXRsZ2NVbWtidTV6ZXkyNzVvQlZtRmo4SExnbmZhck5NZDRrYW9leGF0ME1EQT09Cg==",
+      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.39-mac-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTXoxM1hJTllEQWYxeXJ0TDNFZ2MrTVFpcGhubzdJcVdDQWp1QndwSFdwWXQ0QzFrNWFGRjE4dGlmdVl1dzlvMDNyc3M4Qnd2Z1RHTloyblhtdDI3WUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5OTAwCWZpbGU6SG9ja2V5Q3V0LTAuMS4zOC1tYWMteDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzgKWUhueVFPZ3VWdVJHM1RnRVAwUVQ4d3Q3NGlQZkI5SjBxWXpVNzBOL1AxQlBOUTl5QldBZjdLTG90S0Zab09BL0Y3R0I5TWJlSlZtWW5pNlBhdHVTQVE9PQo=",
-      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.38-mac-x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5wMEtNdkJWTTJNc3VPQVZsbkVwU0xOVERicyt0QW9HOUVCK0hkNmNiK1lzdnBSZ3BJV1N5eklNTjd6Yk5YeVV2VGE1VkF5RUFWUFRQOU1FWDRZTTEwZUhvcWZRMVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2MTQ4CWZpbGU6SG9ja2V5Q3V0LTAuMS4zOS1tYWMteDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzkKcHBaVWQ5Q1BYN29lZzh4a29VRE1ZakJXZHlnc2pqRktZYnFKUnlCZXpHZCtmM2ZIeDRZeXZmdDd6ZC83T1dqd0pwVXFYZUxzcnd4Y0lsakt3eGVMQmc9PQo=",
+      "url": "https://github.com/karakocyawuz/hockeycut-site/releases/download/v0.1.0/HockeyCut-0.1.39-mac-x64.app.tar.gz"
     }
   }
 }
